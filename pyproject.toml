@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saffron-signal-snapshot"
+version = "3.1.1"
+description = "Selector-free SignalSnapshot challenge classifier, RFC 9421 Web Bot Auth signer, and fail-closed HTTP 402 budget state machine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["cryptography>=42.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
