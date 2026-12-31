@@ -9,7 +9,27 @@ description = "Selector-free SignalSnapshot challenge classifier, RFC 9421 Web B
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
+authors = [{name = "Saffron", email = "aladdin@saffronbrowser.com"}]
+keywords = ["ai-agents", "browser-automation", "rfc-9421", "web-bot-auth", "ed25519", "http-402", "prompt-injection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Security :: Cryptography",
+]
 dependencies = ["cryptography>=42.0.0"]
+
+[project.urls]
+Homepage = "https://saffronbrowser.com"
+Repository = "https://github.com/saffron-group/saffron-signal-snapshot"
+Security = "https://saffronbrowser.com/security"
+Issues = "https://github.com/saffron-group/saffron-signal-snapshot/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
