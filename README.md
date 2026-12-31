@@ -1,5 +1,9 @@
 # saffron-signal-snapshot
 
+[![CI](https://github.com/saffron-group/saffron-signal-snapshot/actions/workflows/ci.yml/badge.svg)](https://github.com/saffron-group/saffron-signal-snapshot/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 MIT-licensed, selector-free challenge classifier (`SignalSnapshot`), RFC 9421 Web Bot Auth Ed25519 signer/verifier, and fail-closed HTTP 402 budget state machine extracted from **Saffron Browser** (`https://saffronbrowser.com`).
 
 ## Why This Exists
